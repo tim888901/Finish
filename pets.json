@@ -1,0 +1,17 @@
+{
+    "owner": "Tim",
+    "pets": [
+        {
+            "happy": true,
+            "name": "Max",
+            "type": "Dog",
+            "age": 3
+        },
+        {
+            "happy": false,
+            "name": "Dolly",
+            "type": "Dog",
+            "age": 14
+        }
+    ]
+}
